@@ -1,7 +1,9 @@
 Routes for User Authentication and Authorization 
-POST /users
-POST /users/tokens
-GET /users/tokens
+| Method | Route | Explanation |
+|--|--|--|
+| POST | /users | Registers a new user for AsyncAwait |
+| POST | /users/tokens | Allows a registered user to login to AsyncAwait |
+| GET | /users/tokens | |
 
 Project Routes
 POST /users/:userId/projects
