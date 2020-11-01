@@ -24,6 +24,7 @@
 | GET | /users/:userId/projects/:projectId/ideas | Get ideas for a project |
 | GET | /users/:userId/projects/:projectId/ideas/:ideaId | Get an idea |
 | DELETE | /users/:userId/projects/:projectId/ideas/:ideaId | Delete an idea |
+| POST | /users/:userId/projects/:projectId/ideas/:ideaId/status | Changes status of the idea |
 
 ## Comment Routes
 | Method | Route | Explanation |
