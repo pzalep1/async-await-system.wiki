@@ -37,9 +37,10 @@
 ## Vote Routes
 | Method | Route | Explanation |
 |--|--|--|
-| POST | /users/:userId/projects/:projectId/ideas | Create a new idea in a project |
-| PATCH | /users/:userId/projects/:projectId/ideas/:ideaId | Update an idea |
-| GET | /users/:userId/projects/:projectId/ideas | Get ideas for a project |
-| GET | /users/:userId/projects/:projectId/ideas/:ideaId | Get an idea |
-| DELETE | /users/:userId/projects/:projectId/ideas/:ideaId | Delete an idea |
+| POST | /users/:userId/projects/:projectId/ideas/votes/:voteId | Add a vote |
+| DELETE | /users/:userId/projects/:projectId/ideas/:ideaId/votes/:voteId | Delete a vote |
+| PATCH | /users/:userId/projects/:projectId/ideas/:ideaId/votes/:voteId | Update a vote |
+| GET | /users/:userId/projects/:projectId/ideas/:ideaId/votes | Gets all votes for an Idea |
+
+
 
