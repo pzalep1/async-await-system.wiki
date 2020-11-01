@@ -4,6 +4,8 @@
 | POST | /users | Registers a new user for AsyncAwait |
 | POST | /users/tokens | Allows a registered user to login to AsyncAwait |
 | GET | /users/tokens | Verifies that a users token is valid |
+| PATCH | /users/:userId | Updates a user object |
+| DELETE | /users/:userId | Deletes a user |
 
 ## Project Routes 
 | Method | Route | Explanation |
@@ -15,6 +17,24 @@
 | DELETE | /users/:userId/projects/:projectId | Delete a given project for a user |
 
 ## Idea Routes
+| Method | Route | Explanation |
+|--|--|--|
+| POST | /users/:userId/projects/:projectId/ideas | Create a new idea in a project |
+| PATCH | /users/:userId/projects/:projectId/ideas/:ideaId | Update an idea |
+| GET | /users/:userId/projects/:projectId/ideas | Get ideas for a project |
+| GET | /users/:userId/projects/:projectId/ideas/:ideaId | Get an idea |
+| DELETE | /users/:userId/projects/:projectId/ideas/:ideaId | Delete an idea |
+
+## Comment Routes
+| Method | Route | Explanation |
+|--|--|--|
+| POST | /users/:userId/projects/:projectId/ideas/:ideaId/comments | Create a new comment |
+| PATCH | /users/:userId/projects/:projectId/ideas/:ideaId/comments/:commentId | Update a comment |
+| GET | /users/:userId/projects/:projectId/ideas/:ideaId/comments | Get all of the comments for an idea |
+| GET | /users/:userId/projects/:projectId/ideas/:ideaId/comments/:commentId | Get a comment |
+| DELETE | /users/:userId/projects/:projectId/ideas/:ideaId/comments/:commentId | Delete a comment |
+
+## Vote Routes
 | Method | Route | Explanation |
 |--|--|--|
 | POST | /users/:userId/projects/:projectId/ideas | Create a new idea in a project |
