@@ -15,6 +15,7 @@
 | GET | /users/:userId/projects/:projectId | Get a specific project for a user |
 | GET | /users/:userId/projects | Get all projects for a given user |
 | DELETE | /users/:userId/projects/:projectId | Delete a given project for a user |
+| POST | /users/:userId/projects/:projectId/users | Will add a user to a project |
 
 ## Idea Routes
 | Method | Route | Explanation |
